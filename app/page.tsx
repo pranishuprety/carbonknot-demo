@@ -62,9 +62,6 @@ import {
 } from "@/lib/utils-dashboard";
 
 const ACID = "#b6ff3c";
-const MOSS = "#1f6b3f";
-const ACCENT_BRIGHT = "#b6ff3c";
-const ACCENT = "#1f6b3f";
 const MONTHLY_BUDGET = 200;
 
 const SOURCE_COLOR: Record<string, string> = {
